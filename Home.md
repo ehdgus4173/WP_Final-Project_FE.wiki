@@ -14,8 +14,8 @@ This wiki covers frontend-specific topics. For project-wide topics (architecture
 
 | Member | Pages |
 |--------|-------|
-| Kim Byungchan | Home, Board, Post Detail, Admin |
-| Kim Sinwoo | Login, Register, Write, OAuth/Callback, mention system |
+| 김병찬 | Home, Board, Post Detail, Admin |
+| 김신우 | Login, Register, Write, OAuth/Callback, mention system |
 
 ## Wiki pages
 
@@ -27,3 +27,18 @@ This wiki covers frontend-specific topics. For project-wide topics (architecture
 | [Local Dev Setup](Local-Dev-Setup) | Install, env vars, common issues |
 
 ## Repository layout
+
+```
+WP_Final-Project_FE/
+├── *.html              # 8 pages at root
+├── css/style.css       # Single stylesheet, design tokens
+├── js/
+│   ├── api.js          # API client (apiFetch + 17 endpoint functions)
+│   ├── shared.js       # Auth, escapeHTML, renderNav, renderFooter, handleVote
+│   ├── supabaseClient.js  # OAuth (Supabase init)
+│   └── <page>.js       # One per HTML page
+├── vite.config.js
+├── package.json
+├── .env / .env.example
+└── README.md
+```
