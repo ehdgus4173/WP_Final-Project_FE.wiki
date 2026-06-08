@@ -10,7 +10,6 @@
 
 ```bash
 git clone https://github.com/ehdgus4173/WP_Final-Project_FE.git
-cd WP_Final-Project_FE
 npm install
 ```
 
