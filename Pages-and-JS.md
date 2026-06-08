@@ -17,7 +17,7 @@ For OAuth pages (`login.html`, `callback.html`), also:
 ## Page map
 
 | HTML | JS | Auth | Description |
-|------|-----|------|-------|-------------|
+|------|-----|------|-------------|
 | `index.html` | `js/index.js` | optional |  Today's issue + past issues |
 | `board.html` | `js/board.js` | optional |  Issue header + post list (Top/Latest toggle) |
 | `post.html` | `js/post.js` | optional |  Post body + votes + comments + replies + likes + mentions |
