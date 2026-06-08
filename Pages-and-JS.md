@@ -16,16 +16,16 @@ For OAuth pages (`login.html`, `callback.html`), also:
 
 ## Page map
 
-| HTML | JS | Auth | Owner | Description |
+| HTML | JS | Auth | Description |
 |------|-----|------|-------|-------------|
-| `index.html` | `js/index.js` | optional | 병찬 | Today's issue + past issues |
-| `board.html` | `js/board.js` | optional | 병찬 | Issue header + post list (Top/Latest toggle) |
-| `post.html` | `js/post.js` | optional | 병찬 | Post body + votes + comments + replies + likes + mentions |
-| `admin.html` | `js/admin.js` | admin | 병찬 | Pending issue review + approve/reject/regenerate |
-| `login.html` | `js/login.js` | guest | 신우 | Email + OAuth (Google, GitHub) login |
-| `register.html` | `js/register.js` | guest | 신우 | Account creation |
-| `write.html` | `js/write.js` | required | 신우 | Create / edit post |
-| `callback.html` | `js/callback.js` | — | 신우 | OAuth provider callback handler |
+| `index.html` | `js/index.js` | optional |  Today's issue + past issues |
+| `board.html` | `js/board.js` | optional |  Issue header + post list (Top/Latest toggle) |
+| `post.html` | `js/post.js` | optional |  Post body + votes + comments + replies + likes + mentions |
+| `admin.html` | `js/admin.js` | admin |  Pending issue review + approve/reject/regenerate |
+| `login.html` | `js/login.js` | guest |  Email + OAuth (Google, GitHub) login |
+| `register.html` | `js/register.js` | guest |  Account creation |
+| `write.html` | `js/write.js` | required |  Create / edit post |
+| `callback.html` | `js/callback.js` | — |  OAuth provider callback handler |
 
 ## Page responsibilities
 
