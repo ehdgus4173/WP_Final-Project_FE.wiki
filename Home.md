@@ -14,8 +14,8 @@ This wiki covers frontend-specific topics. For project-wide topics (architecture
 
 | Member | Pages |
 |--------|-------|
-| 김병찬 | Home, Board, Post Detail, Admin |
-| 김신우 | Login, Register, Write, OAuth/Callback, mention system |
+| Kim Byungchan | Home, Board, Post Detail, Admin |
+| Kim Sinwoo | Login, Register, Write, OAuth/Callback, mention system |
 
 ## Wiki pages
 
